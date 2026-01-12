@@ -73,7 +73,6 @@ public class Main {
                         System.out.println("осень");
                         break;
                 }
-                System.out.println("end");
             }
         }
     }
